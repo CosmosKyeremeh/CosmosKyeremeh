@@ -4,9 +4,14 @@
 
 <h1 align="center">Hi 👋 I'm Cosmos Kyeremeh</h1>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=24&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%7C+Next.js+%7C+JavaScript;Building+Modern+Web+Apps;Aspiring+Software+Engineer" />
+</p> -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=C5A059&center=true&vCenter=true&width=700&lines=Frontend-Focused+Developer;React+%7C+Next.js+%7C+TypeScript;Building+Thoughtful+Digital+Experiences;Computer+Science+%26+Engineering" alt="Typing SVG" />
 </p>
+
 
 <p align="center">
  🇬🇭 Ghana • 💻 Web Developer • 🚀 Tech Enthusiast
