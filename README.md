@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=230&section=header&text=Cosmos%20Kyeremeh&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Aspiring%20Software%20Engineer&descAlignY=55" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D14,50:14213D,100:183F70&height=230&section=header&text=Cosmos%20Kyeremeh&fontSize=50&fontColor=E9C46A&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Frontend-Focused%20Developer&descAlignY=55" />
 </p>
 
 <h1 align="center">Hi 👋 I'm Cosmos Kyeremeh</h1>
