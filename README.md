@@ -45,6 +45,8 @@
 
 ---
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D14,50:14213D,100:183F70&height=120&section=footer" />
+
 
 ## 👀 Profile Visitors
 
