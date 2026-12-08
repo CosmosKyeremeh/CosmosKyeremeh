@@ -50,10 +50,10 @@
 
 ## 👀 Profile Visitors
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CosmosKyeremeh&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
-
 ---
 
 ⭐️ From [CosmosKyeremeh](https://github.com/CosmosKyeremeh)
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CosmosKyeremeh&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
